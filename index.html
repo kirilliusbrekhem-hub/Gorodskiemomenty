@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Город, который живёт по-своему</title>
+
+<link rel="icon" href="favicon.ico">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f8f8f8;
+color:#222;
+}
+
+header{
+padding:30px 20px;
+background:white;
+position:sticky;
+top:0;
+z-index:100;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.subtitle{
+color:#666;
+margin-bottom:20px;
+}
+
+.filters{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+}
+
+.filter-btn{
+border:none;
+padding:10px 18px;
+border-radius:30px;
+cursor:pointer;
+background:#eee;
+transition:.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover{
+background:#111;
+color:white;
+}
+
+main{
+padding:40px 20px;
+}
+
+.events-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.event-card{
+background:white;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.event-card:hover{
+transform:translateY(-5px);
+}
+
+.event-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.event-date{
+font-size:14px;
+color:#777;
+margin-bottom:10px;
+}
+
+.event-card h3{
+margin-bottom:10px;
+}
+
+.event-card p{
+color:#666;
+margin-bottom:15px;
+}
+
+.book-btn{
+display:inline-block;
+padding:10px 18px;
+background:black;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:white;
+margin-top:50px;
+}
+
+.hidden{
+display:none;
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:30px;
+}
+
+.event-card img{
+height:180px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+
+<h1>Город, который живёт по-своему</h1>
+
+<p class="subtitle">
+Камерные события для тех, кто замечает детали
+</p>
+
+<div class="filters">
+<button class="filter-btn active" data-filter="all">Все</button>
+<button class="filter-btn" data-filter="music">Музыка</button>
+<button class="filter-btn" data-filter="walk">Прогулки</button>
+<button class="filter-btn" data-filter="food">Еда</button>
+<button class="filter-btn" data-filter="books">Книги</button>
+<button class="filter-btn" data-filter="couple">Для двоих</button>
+</div>
+
+</div>
+</header>
+
+<main>
+
+<div class="container">
+
+<section class="events-grid">
+
+<article class="event-card music">
+<img src="https://picsum.photos/600/400?1" alt="Живой джаз">
+<div class="card-content">
+<div class="event-date">12 июля</div>
+<h3>Живой джаз во дворике</h3>
+<p>Небольшой вечер под открытым небом.</p>
+<a href="event.html" class="book-btn">Записаться</a>
+</div>
+</article>
+
+<article class="event-card walk">
+<img src="https://picsum.photos/600/400?2" alt="Прогулка">
+<div class="card-content">
+<div class="event-date">13 июля</div>
+<h3>Тайные переулки города</h3>
+<p>Авторская прогулка по центру.</p>
+<a href="#" class="book-btn">Записаться</a>
+</div>
+</article>
+
+<article class="event-card food">
+<img src="https://picsum.photos/600/400?3" alt="Дегустация">
+<div class="card-content">
+<div class="event-date">15 июля</div>
+<h3>Кофейная дегустация</h3>
+<p>Спешелти-зёрна и история вкусов.</p>
+<a href="#" class="book-btn">Записаться</a>
+</div>
+</article>
+
+<article class="event-card books">
+<img src="https://picsum.photos/600/400?4" alt="Книжный клуб">
+<div class="card-content">
+<div class="event-date">17 июля</div>
+<h3>Книжный клуб</h3>
+<p>Обсуждаем современную прозу.</p>
+<a href="#" class="book-btn">Записаться</a>
+</div>
+</article>
+
+<article class="event-card couple">
+<img src="https://picsum.photos/600/400?5" alt="Свидание">
+<div class="card-content">
+<div class="event-date">18 июля</div>
+<h3>Вечер для двоих</h3>
+<p>Уютная атмосфера и музыка.</p>
+<a href="#" class="book-btn">Записаться</a>
+</div>
+</article>
+
+<article class="event-card music">
+<img src="https://picsum.photos/600/400?6" alt="Квартирник">
+<div class="card-content">
+<div class="event-date">20 июля</div>
+<h3>Акустический квартирник</h3>
+<p>Живой звук и свечи.</p>
+<a href="#" class="book-btn">Записаться</a>
+</div>
+</article>
+
+<article class="event-card walk">
+<img src="https://picsum.photos/600/400?7" alt="Экскурсия">
+<div class="card-content">
+<div class="event-date">22 июля</div>
+<h3>Фотопрогулка</h3>
+<p>Красивые кадры старого города.</p>
+<a href="#" class="book-btn">Записаться</a>
+</div>
+</article>
+
+<article class="event-card food">
+<img src="https://picsum.photos/600/400?8" alt="Ужин">
+<div class="card-content">
+<div class="event-date">25 июля</div>
+<h3>Гастроужин</h3>
+<p>Авторское меню от шефа.</p>
+<a href="#" class="book-btn">Записаться</a>
+</div>
+</article>
+
+<article class="event-card books">
+<img src="https://picsum.photos/600/400?9" alt="Лекция">
+<div class="card-content">
+<div class="event-date">27 июля</div>
+<h3>Литературная лекция</h3>
+<p>Истории великих писателей.</p>
+<a href="#" class="book-btn">Записаться</a>
+</div>
+</article>
+
+<article class="event-card couple">
+<img src="https://picsum.photos/600/400?10" alt="Кино">
+<div class="card-content">
+<div class="event-date">29 июля</div>
+<h3>Кино под звёздами</h3>
+<p>Романтический вечер.</p>
+<a href="#" class="book-btn">Записаться</a>
+</div>
+</article>
+
+</section>
+
+</div>
+
+</main>
+
+<footer>
+© 2026 City Events
+</footer>
+
+<script>
+
+const buttons =
+document.querySelectorAll('.filter-btn');
+
+const cards =
+document.querySelectorAll('.event-card');
+
+buttons.forEach(button => {
+
+button.addEventListener('click', () => {
+
+buttons.forEach(btn =>
+btn.classList.remove('active'));
+
+button.classList.add('active');
+
+const filter =
+button.dataset.filter;
+
+cards.forEach(card => {
+
+if(filter === 'all'){
+card.classList.remove('hidden');
+}
+else{
+card.classList.toggle(
+'hidden',
+!card.classList.contains(filter)
+);
+}
+
+});
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
